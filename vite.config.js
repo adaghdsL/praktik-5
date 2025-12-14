@@ -4,4 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-})
+  base: '/praktik-5/', // <-- SESUAIKAN DENGAN NAMA REPO
+});
